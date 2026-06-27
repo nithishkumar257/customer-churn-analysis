@@ -150,6 +150,6 @@ This project demonstrates how Microsoft Excel can be used to transform customer 
 
 ## Author
 
-**S. Nithish**
+**Nithish Kumar S**
 
 Internship Project
